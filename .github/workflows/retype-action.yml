@@ -15,10 +15,16 @@ jobs:
          contents: write
 
       steps:
-         - uses: actions/checkout@v4
+         - uses: actions/checkout@v6
 
-         - uses: retypeapp/action-build@latest
+         - uses: actions/setup-dotnet@v5
+           with:
+              dotnet-version: 10.x
 
-         - uses: retypeapp/action-github-pages@latest
+         - uses: retypeapp/action-build@v4
+           with:
+              key: ${{ secrets.RETYPE_KEY }}
+
+         - uses: retypeapp/action-github-pages@v4
            with:
               update-branch: true

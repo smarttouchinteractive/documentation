@@ -3,6 +3,7 @@
 > Welcome to the SmartTouch Interactive® documentation, please use the left side navigation to browse available help documents.
 
 - [Welcome](https://documentation.smarttouchinteractive.com/welcome.md): Welcome
+- [WordPress Plugin](https://documentation.smarttouchinteractive.com/wordpress-plugin/index.md): The SmartTouch plugin adds WordPress editor blocks, custom post types and fields, site settings, NexGEN forms, maps, popups, media processing, and SEO tools.
 
 ## Helpful Instructions
 
@@ -16,3 +17,31 @@
 - [Styling](https://documentation.smarttouchinteractive.com/nexgen-crm/forms/styling.md): The style of the form can be customized in CSS via CSS3 variables (recommended) or directly customizing the selector itself.
 - [Conditions](https://documentation.smarttouchinteractive.com/nexgen-crm/forms/conditions.md): The conditions attribute can be used to modify how certain fields display in relation to other fields values.. for example, if a dropdown has one value show one set of fields and if another show another set of fields.
 - [Event Tracking](https://documentation.smarttouchinteractive.com/nexgen-crm/event-tracking/event-tracking.md): The SmartTouch script (smarttouch.js) tracks user engagement events and pushes them to:
+
+## WordPress Plugin
+
+- [Getting Started](https://documentation.smarttouchinteractive.com/wordpress-plugin/getting-started.md): The plugin declares WordPress 6.0 or later and PHP 8.0 or later.
+- [Settings and Integrations](https://documentation.smarttouchinteractive.com/wordpress-plugin/settings-and-integrations.md): Open SmartTouch > Settings as an administrator. Edit the appropriate tab and use the save control at the top. Settings are stored in the SmartTouch Settings WordPress option as JSON.
+- [SmartTouch Blocks](https://documentation.smarttouchinteractive.com/wordpress-plugin/blocks.md): In the WordPress block editor, use the inserter to add a SmartTouch block, select it, and adjust its toolbar and sidebar controls. Availability depends on the editor context and plugin assets.
+- [Forms and Tracking](https://documentation.smarttouchinteractive.com/wordpress-plugin/forms-and-tracking.md): The SmartTouch Form block uses NexGEN CRM rather than a generic WordPress form builder.
+- [Maps](https://documentation.smarttouchinteractive.com/wordpress-plugin/maps.md): SmartTouch includes two different map workflows. Google Maps is a general marker-based block; Interactive Maps manages lot shapes and statuses using a map post and SVG.
+
+### Post types and custom fields
+
+- [Post types and custom fields](https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/index.md): SmartTouch uses a theme-level post-types.json file to define custom post types, their WordPress editing screens, and options pages. A post type represents a collection of entries, such as communities; a field type controls how one piece of information is edited, such as an image or a selection.
+- [Define post types and options pages](https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/configuration.md): Place the following JSON structure in the active theme's post-types.json. Replace the schema URL with the actual URL or path to your copy of post-types.schema.json; alternatively omit $schema.
+- [Using post types in WordPress](https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/cms.md): In WordPress admin, open the menu named by the definition's menu, for example Communities.
+
+#### Fields
+
+- [Fields](https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/fields/index.md): Fields define the controls and saved values used in post types and options pages.
+- [Text, numbers, dates, and simple values](https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/fields/basic.md): These examples are field entries to put inside fields. See common field options for label, help, span, default, and other shared settings. Each example is a complete JSON object of field entries; you can select the entries you need.
+- [Selections and relationships](https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/fields/choice.md): These examples are entries inside fields. See common field options for shared presentation and validation settings.
+- [Groups, tabs, repeaters, and custom panels](https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/fields/layout.md): The objects shown below are entries in fields; nested fields use the same schema and common options. The structure of these fields also changes the shape of the saved JSON.
+- [Media, links, and addresses](https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/fields/media.md): These JSON examples are entries inside fields. All also accept the common field options. Media editors use the WordPress media library; editors need permission to select or upload the relevant files.
+- [Built-in interactive map post types](https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/interactive-maps.md): When interactive maps are enabled, SmartTouch merges its built-in definitions with the theme's post-types.json. Theme definitions can override values in those defaults.
+- [Popups and Templates](https://documentation.smarttouchinteractive.com/wordpress-plugin/popups-and-templates.md): Open SmartTouch > Popup Templates and add a popup.
+- [Images and Media](https://documentation.smarttouchinteractive.com/wordpress-plugin/images-and-media.md): SmartTouch replaces WordPress's normal intermediate image-size generation with its own image processing. For image attachments, when the WordPress image
+- [SEO and Redirects](https://documentation.smarttouchinteractive.com/wordpress-plugin/seo-and-redirects.md): In the block editor for a standard post or page, open the SEO Settings document panel:
+- [Legacy Homes and Custom Content](https://documentation.smarttouchinteractive.com/wordpress-plugin/legacy-content.md): The Homes and Custom Content menus are legacy data editors. They are separate from the theme's JSON-defined post types. Hide Legacy Settings removes these menus and their related settings tabs from view; it does not migrate or delete their stored data.
+- [Developer Guide](https://documentation.smarttouchinteractive.com/wordpress-plugin/developer-guide.md): The plugin reads post-types.json from the active theme's root and merges it with the built-in interactive map definitions when enabled. Use Post Types and Fields for configuration, storage shapes, and CMS behavior.

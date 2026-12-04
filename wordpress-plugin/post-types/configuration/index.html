@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849738088384">
+
+    <!-- See retype.com -->
+    <meta name="generator" content="Retype 4.6.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Define post types and options pages</title>
+    <meta name="title" content="Define post types and options pages">
+    <meta name="description" content="Place the following JSON structure in the active theme's post-types.json. Replace the schema URL with the actual URL or path to your copy of post-types.schema.json; alternatively omit $schema.">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/configuration/">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://documentation.smarttouchinteractive.com/sitemap.xml">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/configuration/">
+    <meta property="og:title" content="Define post types and options pages">
+    <meta property="og:description" content="Place the following JSON structure in the active theme's post-types.json. Replace the schema URL with the actual URL or path to your copy of post-types.schema.json; alternatively omit $schema.">
+    <meta property="og:site_name" content="SmartTouch Interactive">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/configuration/">
+    <meta name="twitter:title" content="Define post types and options pages">
+    <meta name="twitter:description" content="Place the following JSON structure in the active theme's post-types.json. Replace the schema URL with the actual URL or path to your copy of post-types.schema.json; alternatively omit $schema.">
+
+    <!-- Alternate Markdown -->
+    <link rel="alternate" type="text/markdown" href="https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/configuration.md">
+
+    <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
+
+    <link href="../../../resources/css/retype.css?v=4.6.0.849738088384" rel="stylesheet">
+
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849738088384" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849738088384" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../../../resources/js/prism.js?v=4.6.0.849738088384" defer></script>
+</head>
+<body>
+    <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
+    <div class="absolute bottom-0 left-0" style="top: 5rem; right: 50%"></div>
+
+    <header id="retype-header" class="sticky top-0 z-30 flex w-full h-16 bg-header-bg border-b border-header-border md:h-20">
+        <div class="container relative flex items-center justify-between pr-6 grow md:justify-start">
+            <!-- Mobile menu button skeleton -->
+            <button v-cloak class="skeleton retype-mobile-menu-button flex items-center justify-center shrink-0 overflow-hidden dark:text-white focus:outline-hidden rounded-full w-10 h-10 ml-3.5 md:hidden"><svg xmlns="http://www.w3.org/2000/svg" class="mb-px shrink-0" width="24" height="24" viewBox="0 0 24 24" role="presentation" style="margin-bottom: 0px;"><g fill="currentColor"><path d="M2 4h20v2H2zM2 11h20v2H2zM2 18h20v2H2z"></path></g></svg></button>
+            <div v-cloak id="retype-sidebar-left-toggle-button"></div>
+    
+            <!-- Logo -->
+            <div class="flex items-center justify-between h-full py-2 md:w-75">
+                <div class="flex items-center px-2 md:px-6">
+                    <a id="retype-branding-logo" href="https://documentation.smarttouchinteractive.com/" class="flex items-center leading-snug text-xl">
+                        <span class="dark:text-white font-bold line-clamp-1 md:line-clamp-2">SmartTouch Interactive</span>
+                    </a><span id="retype-branding-label" class="inline-flex mt-1 px-2 py-1 ml-4 text-xs font-medium leading-none items-center rounded-md bg-branding-label-bg text-branding-label-text ring-1 ring-branding-label-border ring-inset md:inline-block">Docs</span>
+                </div>
+    
+                <span class="hidden h-8 border-r md:inline-block border-base-border"></span>
+            </div>
+    
+            <div class="flex justify-between md:grow">
+                <!-- Top Nav -->
+                <nav id="retype-header-nav" class="hidden md:flex">
+                    <ul class="flex flex-col mb-4 md:pl-16 md:mb-0 md:flex-row md:items-center">
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="https://smarttouchinteractive.com/contact-us/">Contact Us</a>
+                        </li>
+    
+                    </ul>
+                </nav>
+    
+                <div v-cloak class="flex justify-end grow">
+                    <div id="retype-mobile-search-button"></div>
+                    <doc-search-desktop></doc-search-desktop>
+    
+                    <doc-theme-switch class="lg:ml-2"></doc-theme-switch>
+                    <doc-history></doc-history>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <div id="retype-container" class="container relative flex bg-white">
+        <!-- Sidebar Skeleton -->
+        <div v-cloak class="fixed flex flex-col shrink-0 duration-300 ease-in-out bg-sidebar-left-bg border-sidebar-left-border sidebar top-20 w-75 border-r h-screen md:sticky transition-transform skeleton">
+        
+            <div class="flex items-center h-16 px-6">
+                <input id="retype-filter-input-mock" class="w-full h-10 pl-8 px-3 py-2 transition-colors duration-200 ease-linear bg-filter-bg border border-filter-border rounded-lg shadow-none md:text-sm hover:border-filter-border-hover focus:outline-hidden focus:border-filter-border-focus placeholder-filter-placeholder" type="text">
+            </div>
+        
+            <div class="pl-6 mt-1 mb-4">
+                <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            </div>
+        
+            <div class="shrink-0 mt-auto bg-transparent dark:border-base-border">
+                <a class="flex items-center justify-center flex-nowrap h-16 text-gray-350 dark:text-dark-400 hover:text-gray-600 dark:hover:text-dark-300 transition-colors duration-150 ease-in docs-powered-by" target="_blank" href="https://retype.com/" rel="noopener">
+                    <span class="text-xs whitespace-nowrap">Powered by</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="ml-2" fill="currentColor" width="96" height="20" overflow="visible"><path d="M0 0v20h13.59V0H0zm11.15 17.54H2.44V2.46h8.71v15.08zM15.8 20h2.44V4.67L15.8 2.22zM20.45 6.89V20h2.44V9.34z"/><g><path d="M40.16 8.44c0 1.49-.59 2.45-1.75 2.88l2.34 3.32h-2.53l-2.04-2.96h-1.43v2.96h-2.06V5.36h3.5c1.43 0 2.46.24 3.07.73s.9 1.27.9 2.35zm-2.48 1.1c.26-.23.38-.59.38-1.09 0-.5-.13-.84-.4-1.03s-.73-.28-1.39-.28h-1.54v2.75h1.5c.72 0 1.2-.12 1.45-.35zM51.56 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92h4.74v1.83h-6.79V5.36h6.64zM60.09 7.15v7.48h-2.06V7.15h-2.61V5.36h7.28v1.79h-2.61zM70.81 14.64h-2.06v-3.66l-3.19-5.61h2.23l1.99 3.45 1.99-3.45H74l-3.19 5.61v3.66zM83.99 6.19c.65.55.97 1.4.97 2.55s-.33 1.98-1 2.51-1.68.8-3.04.8h-1.23v2.59h-2.06V5.36h3.26c1.42 0 2.45.28 3.1.83zm-1.51 3.65c.25-.28.37-.69.37-1.22s-.16-.92-.48-1.14c-.32-.23-.82-.34-1.5-.34H79.7v3.12h1.38c.68 0 1.15-.14 1.4-.42zM95.85 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92H96v1.83h-6.79V5.36h6.64z"/></g></svg>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Sidebar component -->
+        <doc-sidebar v-cloak>
+            <template #sidebar-footer>
+                <div class="shrink-0 mt-auto border-t md:bg-transparent md:border-none dark:border-base-border">
+        
+                    <div class="py-3 px-6 md:hidden border-b dark:border-base-border">
+                        <nav>
+                            <ul class="flex flex-wrap justify-center items-center">
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="https://smarttouchinteractive.com/contact-us/">Contact Us</a>
+                                </li>
+        
+                            </ul>
+                        </nav>
+                    </div>
+        
+                    <a class="flex items-center justify-center flex-nowrap h-16 text-gray-350 dark:text-dark-400 hover:text-gray-600 dark:hover:text-dark-300 transition-colors duration-150 ease-in docs-powered-by" target="_blank" href="https://retype.com/" rel="noopener">
+                        <span class="text-xs whitespace-nowrap">Powered by</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="ml-2" fill="currentColor" width="96" height="20" overflow="visible"><path d="M0 0v20h13.59V0H0zm11.15 17.54H2.44V2.46h8.71v15.08zM15.8 20h2.44V4.67L15.8 2.22zM20.45 6.89V20h2.44V9.34z"/><g><path d="M40.16 8.44c0 1.49-.59 2.45-1.75 2.88l2.34 3.32h-2.53l-2.04-2.96h-1.43v2.96h-2.06V5.36h3.5c1.43 0 2.46.24 3.07.73s.9 1.27.9 2.35zm-2.48 1.1c.26-.23.38-.59.38-1.09 0-.5-.13-.84-.4-1.03s-.73-.28-1.39-.28h-1.54v2.75h1.5c.72 0 1.2-.12 1.45-.35zM51.56 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92h4.74v1.83h-6.79V5.36h6.64zM60.09 7.15v7.48h-2.06V7.15h-2.61V5.36h7.28v1.79h-2.61zM70.81 14.64h-2.06v-3.66l-3.19-5.61h2.23l1.99 3.45 1.99-3.45H74l-3.19 5.61v3.66zM83.99 6.19c.65.55.97 1.4.97 2.55s-.33 1.98-1 2.51-1.68.8-3.04.8h-1.23v2.59h-2.06V5.36h3.26c1.42 0 2.45.28 3.1.83zm-1.51 3.65c.25-.28.37-.69.37-1.22s-.16-.92-.48-1.14c-.32-.23-.82-.34-1.5-.34H79.7v3.12h1.38c.68 0 1.15-.14 1.4-.42zM95.85 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92H96v1.83h-6.79V5.36h6.64z"/></g></svg>
+                    </a>
+                </div>
+            </template>
+        </doc-sidebar>
+
+        <div class="grow min-w-0 bg-body-bg">
+            <!-- Render "toolbar" template here on api pages --><!-- Render page content -->
+<div class="flex">
+    <div id="retype-main" class="min-w-0 p-4 grow md:px-16">
+        <main class="relative pb-12 lg:pt-2">
+            <div class="relative retype-markdown" id="retype-content">
+                <!-- Rendered if sidebar right is enabled -->
+                <div id="retype-sidebar-right-toggle"></div>
+                <doc-page-actions></doc-page-actions>
+
+                <!-- Page content  -->
+<h1 id="define-post-types-and-options-pages">Define post types and options pages</h1>
+<p>Place the following JSON structure in the active theme&#x27;s <code translate="no" v-pre>post-types.json</code>. Replace the schema URL with the actual URL or path to your copy of <code translate="no" v-pre>post-types.schema.json</code>; alternatively omit <code translate="no" v-pre>$schema</code>.</p>
+<h2 id="custom-post-type">Custom post type</h2>
+<div id="custom-post-type-code-1" class="codeblock-wrapper"><doc-codeblock>
+<pre translate="no" class="language-json"><code v-pre class="language-json">{
+  &quot;$schema&quot;: &quot;https://example.com/post-types.schema.json&quot;,
+  &quot;community&quot;: {
+    &quot;name&quot;: &quot;Community&quot;,
+    &quot;menu&quot;: &quot;Communities&quot;,
+    &quot;icon&quot;: &quot;dashicons-admin-home&quot;,
+    &quot;position&quot;: 21,
+    &quot;slug&quot;: &quot;communities&quot;,
+    &quot;revisions&quot;: true,
+    &quot;columns&quot;: [&quot;city&quot;, &quot;status&quot;, [&quot;Price&quot;, &quot;pricing.min&quot;]],
+    &quot;filters&quot;: [&quot;city&quot;, [&quot;Status&quot;, &quot;status&quot;]],
+    &quot;sortable&quot;: [&quot;city&quot;],
+    &quot;fields&quot;: {
+      &quot;city&quot;: {
+        &quot;label&quot;: &quot;City&quot;,
+        &quot;type&quot;: &quot;text&quot;,
+        &quot;required&quot;: true,
+        &quot;span&quot;: 6
+      },
+      &quot;status&quot;: {
+        &quot;label&quot;: &quot;Status&quot;,
+        &quot;type&quot;: &quot;select&quot;,
+        &quot;span&quot;: 6,
+        &quot;options&quot;: [
+          { &quot;value&quot;: &quot;open&quot;, &quot;label&quot;: &quot;Open&quot; },
+          { &quot;value&quot;: &quot;closed&quot;, &quot;label&quot;: &quot;Closed&quot; }
+        ]
+      },
+      &quot;pricing&quot;: {
+        &quot;label&quot;: &quot;Pricing&quot;,
+        &quot;type&quot;: &quot;group&quot;,
+        &quot;fields&quot;: {
+          &quot;min&quot;: { &quot;label&quot;: &quot;Minimum&quot;, &quot;type&quot;: &quot;number&quot;, &quot;format&quot;: &quot;usd&quot; },
+          &quot;max&quot;: { &quot;label&quot;: &quot;Maximum&quot;, &quot;type&quot;: &quot;number&quot;, &quot;format&quot;: &quot;usd&quot; }
+        }
+      }
+    }
+  }
+}</code></pre>
+</doc-codeblock></div>
+<p><code translate="no" v-pre>community</code> is the WordPress post type name; <code translate="no" v-pre>Communities</code> is its menu label. The City and Status inputs share a row, Pricing is a nested object, and the list screen gets columns and filters. <code translate="no" v-pre>slug</code> enables public post URLs; it does not create a theme template or automatically display the field values.</p>
+<h2 id="options-page">Options page</h2>
+<p>Add a second definition alongside <code translate="no" v-pre>community</code> (not inside it):</p>
+<div id="options-page-code-1" class="codeblock-wrapper"><doc-codeblock>
+<pre translate="no" class="language-json"><code v-pre class="language-json">{
+  &quot;site_options&quot;: {
+    &quot;name&quot;: &quot;Site Options&quot;,
+    &quot;menu&quot;: &quot;Site Options&quot;,
+    &quot;options&quot;: true,
+    &quot;icon&quot;: &quot;dashicons-admin-generic&quot;,
+    &quot;position&quot;: 22,
+    &quot;fields&quot;: {
+      &quot;phone&quot;: { &quot;label&quot;: &quot;Phone&quot;, &quot;type&quot;: &quot;tel&quot; },
+      &quot;logo&quot;: { &quot;label&quot;: &quot;Logo&quot;, &quot;type&quot;: &quot;image&quot; }
+    }
+  }
+}</code></pre>
+</doc-codeblock></div>
+<p>The top-level key is also the WordPress option name. Users with <code translate="no" v-pre>manage_options</code> see a Site Options menu and a single <strong>Save</strong> form instead of a list of posts. Read its saved JSON with <code translate="no" v-pre>json_decode(get_option('site_options'))</code>. An options page is not a post type and has no post URLs, list columns, or post revisions.</p>
+<h2 id="definition-options">Definition options</h2>
+<retype-table copy-text="| Option | Type | Meaning |
+| --- | --- | --- |
+| `name` | String, required | Singular label, e.g. `Community`. Used in editor labels. |
+| `menu` | String, required | Admin menu and collection label, e.g. `Communities`. |
+| `fields` | Object, required | Field keys mapped to field definitions; see the [field guides](index.md#start-here). |
+| `options` | Boolean or object | A truthy value creates an options page rather than a post type. Use `true`; object contents are not consumed. |
+| `icon` | String, SVG object, or `false` | For a post type use a Dashicon string or `{ &quot;view&quot;: &quot;0 0 24 24&quot;, &quot;path&quot;: &quot;...&quot; }`. For an options page use a WordPress menu icon string. The schema accepts `false`, but the post type registration path treats non-strings as SVG objects, so do not rely on `false` there. |
+| `position` | Integer | Menu position, default `21`. |
+| `slug` | String | Enables publicly queryable post URLs and sets the rewrite slug, with leading/trailing slashes removed. It does not create an archive or template. |
+| `parent` | String | Top-level single `related` field key used to build URLs under the selected post. Separate from WordPress `post_parent`; see [relationships](Fields/Choice.md#parent-based-urls). |
+| `has_archive` | Boolean | Sets WordPress's archive flag. A working public archive depends on permalink settings and theme templates. |
+| `hidden` | Boolean | Hides the post type's menu, not the underlying content or access. |
+| `revisions` | Boolean | Adds WordPress revision support. |
+| `rest` | Boolean | When true, skips registration of the definition. It does **not** mean “enable REST”; registered types already set `show_in_rest`. Use this only when another component registers the post type. |
+| `columns` | Array | Adds list columns: a top-level field key or `[&quot;Heading&quot;, &quot;nested.path&quot;]`. A string can use a `field_` prefix. A path ending in `.min` also prints sibling `.max` when present. |
+| `filters` | Array | Dropdown filters for top-level fields, as `&quot;field_key&quot;` or `[&quot;Heading&quot;, &quot;field_key&quot;]`. Multiple-value fields use JSON array matching. |
+| `sortable` | Array or boolean | Prefer an array of top-level field keys. It registers sortable headers and, when configured, enables the type in Simple Custom Post Order. The schema allows booleans for compatibility, but `true` is not a column list and the hook iterates it. A sortable header does not by itself implement JSON-value sorting. |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Option</th>
+<th>Type</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code translate="no" v-pre>name</code></td>
+<td>String, required</td>
+<td>Singular label, e.g. <code translate="no" v-pre>Community</code>. Used in editor labels.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>menu</code></td>
+<td>String, required</td>
+<td>Admin menu and collection label, e.g. <code translate="no" v-pre>Communities</code>.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>fields</code></td>
+<td>Object, required</td>
+<td>Field keys mapped to field definitions; see the <a href="../#start-here">field guides</a>.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>options</code></td>
+<td>Boolean or object</td>
+<td>A truthy value creates an options page rather than a post type. Use <code translate="no" v-pre>true</code>; object contents are not consumed.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>icon</code></td>
+<td>String, SVG object, or <code translate="no" v-pre>false</code></td>
+<td>For a post type use a Dashicon string or <code translate="no" v-pre>{ &quot;view&quot;: &quot;0 0 24 24&quot;, &quot;path&quot;: &quot;...&quot; }</code>. For an options page use a WordPress menu icon string. The schema accepts <code translate="no" v-pre>false</code>, but the post type registration path treats non-strings as SVG objects, so do not rely on <code translate="no" v-pre>false</code> there.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>position</code></td>
+<td>Integer</td>
+<td>Menu position, default <code translate="no" v-pre>21</code>.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>slug</code></td>
+<td>String</td>
+<td>Enables publicly queryable post URLs and sets the rewrite slug, with leading/trailing slashes removed. It does not create an archive or template.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>parent</code></td>
+<td>String</td>
+<td>Top-level single <code translate="no" v-pre>related</code> field key used to build URLs under the selected post. Separate from WordPress <code translate="no" v-pre>post_parent</code>; see <a href="../fields/choice/#parent-based-urls">relationships</a>.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>has_archive</code></td>
+<td>Boolean</td>
+<td>Sets WordPress&#x27;s archive flag. A working public archive depends on permalink settings and theme templates.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>hidden</code></td>
+<td>Boolean</td>
+<td>Hides the post type&#x27;s menu, not the underlying content or access.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>revisions</code></td>
+<td>Boolean</td>
+<td>Adds WordPress revision support.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>rest</code></td>
+<td>Boolean</td>
+<td>When true, skips registration of the definition. It does <strong>not</strong> mean “enable REST”; registered types already set <code translate="no" v-pre>show_in_rest</code>. Use this only when another component registers the post type.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>columns</code></td>
+<td>Array</td>
+<td>Adds list columns: a top-level field key or <code translate="no" v-pre>[&quot;Heading&quot;, &quot;nested.path&quot;]</code>. A string can use a <code translate="no" v-pre>field_</code> prefix. A path ending in <code translate="no" v-pre>.min</code> also prints sibling <code translate="no" v-pre>.max</code> when present.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>filters</code></td>
+<td>Array</td>
+<td>Dropdown filters for top-level fields, as <code translate="no" v-pre>&quot;field_key&quot;</code> or <code translate="no" v-pre>[&quot;Heading&quot;, &quot;field_key&quot;]</code>. Multiple-value fields use JSON array matching.</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>sortable</code></td>
+<td>Array or boolean</td>
+<td>Prefer an array of top-level field keys. It registers sortable headers and, when configured, enables the type in Simple Custom Post Order. The schema allows booleans for compatibility, but <code translate="no" v-pre>true</code> is not a column list and the hook iterates it. A sortable header does not by itself implement JSON-value sorting.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<p>Column rendering is implemented for text, email, phone, URL, textarea, richtext, boolean, number, color, image, gallery, select, and related fields; not every field type has a list renderer. A path column displays its raw value, not type-specific formatting. Filters operate on top-level fields; use defined fields rather than nested paths.</p>
+<h2 id="permalinks-and-schema-changes">Permalinks and schema changes</h2>
+<p>After changing public URL configuration, refresh WordPress permalink settings if needed and verify the resulting URLs. URL and archive behavior also depend on the theme. Back up content and plan a data migration before renaming post type or field keys; opening an editor can remove values not present in the current field schema. Defaults are initial values, not migrations.</p>
+
+                
+                <!-- Required only on API pages -->
+                <doc-toolbar-member-filter-no-results></doc-toolbar-member-filter-no-results>
+            </div>
+            <footer id="retype-content-footer" class="clear-both">
+            
+                <nav id="retype-nextprev" class="print:hidden flex mt-14">
+                    <div class="w-1/2">
+                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../../wordpress-plugin/post-types/">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="mr-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19 11H7.41l5.29-5.29a.996.996 0 10-1.41-1.41l-7 7a1 1 0 000 1.42l7 7a1.024 1.024 0 001.42-.01.996.996 0 000-1.41L7.41 13H19c.55 0 1-.45 1-1s-.45-1-1-1z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
+                            <span>
+                                <span class="block text-xs font-normal text-base-text-muted">Previous</span>
+                                <span class="block mt-1">Post types and custom fields</span>
+                            </span>
+                        </a>
+                    </div>
+            
+                    <div class="w-1/2">
+                        <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../../wordpress-plugin/post-types/cms/">
+                            <span>
+                                <span class="block text-xs font-normal text-right text-base-text-muted">Next</span>
+                                <span class="block mt-1">Using post types in Word​Press</span>
+                            </span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ml-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19.92 12.38a1 1 0 00-.22-1.09l-7-7a.996.996 0 10-1.41 1.41l5.3 5.3H5c-.55 0-1 .45-1 1s.45 1 1 1h11.59l-5.29 5.29a.996.996 0 000 1.41c.19.2.44.3.7.3s.51-.1.71-.29l7-7c.09-.09.16-.21.21-.33z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
+                        </a>
+                    </div>
+                </nav>
+            </footer>
+        </main>
+
+        <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
+            <footer class="flex flex-wrap items-center justify-between print:justify-center">
+                <div id="retype-footer-links" class="print:hidden">
+                    <ul class="flex flex-wrap items-center text-sm">
+                    </ul>
+                </div>
+                <div id="retype-copyright" class="print:justify-center py-2 text-footer-text font-footer-link text-sm leading-relaxed"><p>© Copyright 2026. All rights reserved.</p></div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Rendered if sidebar right is enabled -->
+    <!-- Sidebar right skeleton-->
+    <div v-cloak class="fixed top-0 bottom-0 right-0 translate-x-full bg-sidebar-right-bg border-sidebar-right-border lg:sticky lg:border-l lg:shrink-0 lg:pt-6 lg:translate-x-0 sm:w-1/2 lg:w-64 lg:z-0 md:w-104 sidebar-right skeleton">
+        <div class="pl-5">
+            <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+        </div>
+    </div>
+
+    <!-- User should be able to hide sidebar right -->
+    <doc-sidebar-right v-cloak></doc-sidebar-right>
+</div>
+
+        </div>
+    </div>
+
+    <doc-search-mobile></doc-search-mobile>
+    <doc-back-to-top></doc-back-to-top>
+</div>
+
+
+    <div id="retype-overlay-target"></div>
+
+        <script data-cfasync="false">window.__DOCS__ = { "title": "Define post types and options pages", level: 3, icon: "file", hasPrism: true, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/wordpress-plugin/post-types/configuration.md" }</script>
+</body>
+</html>

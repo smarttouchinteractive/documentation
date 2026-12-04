@@ -2,26 +2,106 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://documentation.smarttouchinteractive.com/</loc>
-    <lastmod>2026-12-04T16:03:40Z</lastmod>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
   </url>
   <url>
     <loc>https://documentation.smarttouchinteractive.com/helpful-instructions/google-maps-api-key/</loc>
-    <lastmod>2026-12-04T16:03:40Z</lastmod>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
   </url>
   <url>
-    <loc>https://documentation.smarttouchinteractive.com/nexgen-crm/forms/customizing/</loc>
-    <lastmod>2026-12-04T16:03:40Z</lastmod>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/settings-and-integrations/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
   </url>
   <url>
-    <loc>https://documentation.smarttouchinteractive.com/nexgen-crm/forms/styling/</loc>
-    <lastmod>2026-12-04T16:03:40Z</lastmod>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/maps/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
   </url>
   <url>
-    <loc>https://documentation.smarttouchinteractive.com/nexgen-crm/forms/conditions/</loc>
-    <lastmod>2026-12-04T16:03:40Z</lastmod>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/getting-started/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
   </url>
   <url>
     <loc>https://documentation.smarttouchinteractive.com/nexgen-crm/event-tracking/</loc>
-    <lastmod>2026-12-04T16:03:40Z</lastmod>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/blocks/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/forms-and-tracking/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/nexgen-crm/forms/customizing/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/fields/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/nexgen-crm/forms/styling/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/nexgen-crm/forms/conditions/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/popups-and-templates/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/images-and-media/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/seo-and-redirects/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/developer-guide/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/legacy-content/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/cms/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/configuration/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/interactive-maps/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/fields/choice/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/fields/layout/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/fields/media/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
+  </url>
+  <url>
+    <loc>https://documentation.smarttouchinteractive.com/wordpress-plugin/post-types/fields/basic/</loc>
+    <lastmod>2026-12-04T16:21:03Z</lastmod>
   </url>
 </urlset>
